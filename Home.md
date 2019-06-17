@@ -1,1 +1,2 @@
+Please visit the following link for overall understanding of General RTOS concepts-
 [General RTOS Concepts](http://dev.ti.com/tirex/content/simplelink_academy_cc2640r2sdk_1_14_02_04/modules/rtos_concepts/rtos_concepts.html)
