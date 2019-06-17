@@ -1,8 +1,11 @@
 Please visit the following link for overall understanding of General RTOS concepts-
-[General RTOS Concepts](http://dev.ti.com/tirex/content/simplelink_academy_cc2640r2sdk_1_14_02_04/modules/rtos_concepts/rtos_concepts.html)
 
-General RTOS Concepts
-Introduction
+[General RTOS Concepts]
+
+(http://dev.ti.com/tirex/content/simplelink_academy_cc2640r2sdk_1_14_02_04/modules/rtos_concepts/rtos_concepts.html)
+
+# **General RTOS Concepts**
+**## Introduction**
 “A real-time operating system (RTOS) is an operating system (OS) intended to serve real-time application process data as it comes in, typically without buffering delays. (wikipedia.org)”
 
 Key factors in an RTOS are minimal interrupt latency and minimal thread switching latency. An RTOS is valued more for how quickly or how predictably it can respond than for the amount of work it can perform in a given period of time.
@@ -22,6 +25,7 @@ Here's what we'll learn:
 
 Basic understanding of RTOS terms
 Basic understanding of an RTOS scheduling
+
 Terminology
 Let's first standardize on some key definitions. It's assumed that you have a basic understanding of embedded processing in regards to knowing what an interrupt is, what a stack is, etc.
 
